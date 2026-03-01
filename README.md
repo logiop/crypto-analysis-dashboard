@@ -1,39 +1,39 @@
 # 📊 Crypto Analysis Dashboard
 
-Un'analisi completa e interattiva di criptovalute con Jupyter Notebooks, Python scripts e un dashboard Streamlit.
+A comprehensive and interactive analysis of cryptocurrencies with Jupyter Notebooks, Python scripts, and a Streamlit dashboard.
 
-**Dataset:** 5 criptovalute (Bitcoin, Ethereum, Cardano, Solana, Ripple) | 731 giorni (2023-2024) | 3,655 osservazioni
+**Dataset:** 5 cryptocurrencies (Bitcoin, Ethereum, Cardano, Solana, Ripple) | 731 days (2023-2024) | 3,655 observations
 
 ---
 
 ## ✨ Features
 
 ### 📓 Jupyter Notebooks
-- **Crypto_Analysis.ipynb** - Analisi esplorativa (EDA) con 13 sezioni
-- **Advanced_Analysis.ipynb** - Analisi avanzate con 13 sezioni
+- **Crypto_Analysis.ipynb** - Exploratory Data Analysis (EDA) with 13 sections
+- **Advanced_Analysis.ipynb** - Advanced analysis with 13 sections
 
-### 🎨 Dashboard Streamlit (INTERATTIVO)
-- **dashboard.py** - 7 pagine interactive con Plotly charts
+### 🎨 Streamlit Dashboard (INTERACTIVE)
+- **dashboard.py** - 7 interactive pages with Plotly charts
 
 ### 🔧 Python Scripts
-- **crypto_analysis.py** - Analisi completa EDA
-- **advanced_analysis.py** - Analisi avanzate
-- **save_crypto_dataset.py** - Creazione e salvataggio dataset
+- **crypto_analysis.py** - Complete EDA analysis
+- **advanced_analysis.py** - Advanced analysis
+- **save_crypto_dataset.py** - Dataset creation and saving
 
-### 📊 Analisi Incluse
+### 📊 Included Analysis
 
-#### Indicatori Tecnici
+#### Technical Indicators
 - RSI (Relative Strength Index)
 - MACD (Moving Average Convergence Divergence)
 - Bollinger Bands
 
 #### Backtesting
-- Strategia RSI (Buy@<30, Sell@>70)
-- Comparazione vs Buy & Hold
-- Metriche di performance (Sharpe Ratio, Max Drawdown)
+- RSI Trading Strategy (Buy@<30, Sell@>70)
+- Performance comparison vs Buy & Hold
+- Performance metrics (Sharpe Ratio, Max Drawdown)
 
 #### Risk Analysis
-- Value at Risk (VaR) a 95% confidence
+- Value at Risk (VaR) at 95% confidence
 - Expected Shortfall (CVaR)
 - Volatility analysis
 
@@ -52,15 +52,15 @@ pip install pandas numpy matplotlib seaborn plotly
 pip install scikit-learn jupyter streamlit
 ```
 
-### Lanciare il Dashboard
+### Run the Dashboard
 ```bash
 cd crypto-analysis-dashboard
 streamlit run dashboard.py
 ```
 
-Accedi a: `http://localhost:8501`
+Access at: `http://localhost:8501`
 
-### Aprire i Jupyter Notebooks
+### Open Jupyter Notebooks
 ```bash
 # EDA
 jupyter lab Crypto_Analysis.ipynb
@@ -71,7 +71,7 @@ jupyter lab Advanced_Analysis.ipynb
 
 ---
 
-## 📁 Struttura Progetto
+## 📁 Project Structure
 
 ```
 crypto-analysis-dashboard/
@@ -99,24 +99,24 @@ crypto-analysis-dashboard/
 ## 📊 Dashboard Pages
 
 ### 🏠 Home
-- Riepilogo generale
-- Rendimenti principali
+- General overview
+- Main returns
 - Features overview
 
 ### 📈 Overview
-- Trend prezzi interattivi
-- Volume di trading
-- Statistiche descrittive
-- Multi-select crypto e date range
+- Interactive price trends
+- Trading volume
+- Descriptive statistics
+- Multi-select crypto and date range
 
-### 🔧 Indicatori Tecnici
-- RSI(14) con livelli oversold/overbought
-- MACD con signal line
+### 🔧 Technical Indicators
+- RSI(14) with oversold/overbought levels
+- MACD with signal line
 - Bollinger Bands
 - Real-time metrics
 
 ### 🎯 Backtesting
-- Strategia RSI vs Buy & Hold
+- RSI Strategy vs Buy & Hold
 - Cumulative returns chart
 - Drawdown analysis
 - Performance metrics
@@ -133,7 +133,7 @@ crypto-analysis-dashboard/
 - Cluster composition
 - Feature analysis
 
-### 📊 Comparazione
+### 📊 Comparison
 - Return ranking
 - Volatility comparison
 - Sharpe Ratio analysis
@@ -143,11 +143,11 @@ crypto-analysis-dashboard/
 
 ## 📈 Key Insights
 
-✅ **Bitcoin è il più stabile** - Volatilità 2.50%
-✅ **Solana ha il miglior Sharpe Ratio** - 0.19
-✅ **RSI Strategy batte Buy&Hold** - +51.99% vs -13.96% per Bitcoin
-✅ **VaR Analysis** - Solana più rischiosa (-8.86%)
-✅ **Clustering** - 3 profili di rischio identificati
+✅ **Bitcoin is Most Stable** - Volatility 2.50%
+✅ **Solana Best Risk-Adjusted Returns** - Sharpe Ratio 0.19
+✅ **RSI Strategy Outperforms Buy&Hold** - +51.99% vs -13.96% for Bitcoin
+✅ **VaR Analysis** - Solana Highest Risk (-8.86%)
+✅ **Clustering** - 3 Risk Profiles Identified
 
 ---
 
@@ -172,7 +172,7 @@ crypto-analysis-dashboard/
 - Date (YYYY-MM-DD)
 - Cryptocurrency (Bitcoin, Ethereum, Cardano, Solana, Ripple)
 - Price (USD)
-- Volume (Milioni)
+- Volume (Millions)
 - Market_Cap (USD)
 
 **Time Range:** 2023-01-01 to 2024-12-31
@@ -181,7 +181,7 @@ crypto-analysis-dashboard/
 
 ---
 
-## 🔧 Errori Corretti (v1.1)
+## 🔧 Bug Fixes (v1.1)
 
 ✅ Fixed Plotly size parameter with negative values
 ✅ Fixed Streamlit slider with timestamp objects
@@ -213,18 +213,18 @@ python scripts/save_crypto_dataset.py
 
 ## 🤝 Contributing
 
-Contribuzioni ben accette! Per favore:
-1. Fork il progetto
-2. Crea un feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit i cambiamenti (`git commit -m 'Add AmazingFeature'`)
-4. Push al branch (`git push origin feature/AmazingFeature`)
-5. Apri una Pull Request
+Contributions are welcome! Please:
+1. Fork the project
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
 ---
 
 ## 📄 License
 
-Questo progetto è under MIT License - vedi il file LICENSE per i dettagli.
+This project is under MIT License - see the LICENSE file for details.
 
 ---
 
@@ -243,9 +243,9 @@ Questo progetto è under MIT License - vedi il file LICENSE per i dettagli.
 
 ## 📧 Support
 
-Per domande o issues, apri una GitHub Issue o contatta direttamente.
+For questions or issues, please open a GitHub Issue or contact directly.
 
 ---
 
-**Last Updated:** Marzo 2026
+**Last Updated:** March 2026
 **Version:** 1.1
